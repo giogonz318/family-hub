@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Family Hub",
+    "slug": "couple-finance",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "couple-finance",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0d0d16"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.couplebudget.app",
+      "infoPlist": {
+        "NSUserNotificationsUsageDescription": "We use notifications to remind you of upcoming bills and payment due dates."
+      }
+    },
+    "android": {
+      "permissions": ["SCHEDULE_EXACT_ALARM", "USE_EXACT_ALARM"]
+    },
+    "web": {
+      "favicon": "./assets/images/icon.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "origin": "https://replit.com/"
+        }
+      ],
+      "expo-font",
+      "expo-web-browser",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/icon.png",
+          "color": "#2a6bb5"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
